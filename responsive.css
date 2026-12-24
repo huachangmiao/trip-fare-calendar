@@ -43,3 +43,48 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
  .hero h1{font-size:1.23rem}.modes>span{display:none}
 }
 @media(max-height:530px){.summary{position:static}}
+.options{margin:0 0 18px}.options .small{margin:9px 0 14px;line-height:1.65}
+#switches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.switch{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:5px;padding:14px;border-radius:13px;border:1px solid #dce4f2;background:#f9fbff;color:#173360}
+.switch span{display:flex;width:100%;align-items:center;justify-content:space-between;gap:5px}
+.switch i{display:block;position:relative;border-radius:15px;background:#c8d3e6;width:30px;height:18px;flex-shrink:0}
+.switch i:before{content:'';position:absolute;border-radius:50%;height:12px;width:12px;left:3px;top:3px;background:white}
+.switch b{font-size:.92rem}.switch small{font-size:.8rem;line-height:1.6;font-weight:450;color:#506582}
+.switch strong{font-size:.94rem;margin-top:auto;color:#087964}.switch[disabled]{opacity:.6;cursor:auto}
+.switch[aria-pressed=true]{background:#f0faf7;border-color:#49ae9a}
+.switch[aria-pressed=true] i{background:#008775}.switch[aria-pressed=true] i:before{left:15px}
+#quotes .linklike{white-space:normal}
+#rules{line-height:1.55}#meet{font-size:.82rem}
+@media(max-width:940px){
+ #switches{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:740px){
+ .options{padding:15px;margin-bottom:12px}
+ .staylist{align-items:center}.staylist .stay small{display:block;font-size:.72rem}
+ #stays{justify-content:space-between}.staylist .stay{flex:1;min-width:0}
+ .staylist .stay small,.stay b{white-space:nowrap}
+ .staylist{padding-top:6px}.staylist .linklike{min-height:36px}
+ #meet{font-size:.78rem}
+}
+@media(max-width:560px){
+ .options{padding:13px}.options h2{font-size:1.05rem}.options .plain{font-size:.8rem;min-height:34px}
+ .options .small{font-size:.81rem;margin-top:4px}
+ #switches{gap:8px}.switch{padding:10px;gap:6px}
+ .switch b{font-size:.84rem}.switch small{font-size:.76rem}
+ .switch strong{font-size:.88rem}
+ .subtitle i,.hint i,.subtotal i{display:none}
+ .staylist{padding-top:5px;gap:6px}.staylist .stay small{font-size:.73rem}
+ .summary .staylist .stay small{max-width:21vw;overflow:hidden;text-overflow:ellipsis}
+ #rules{gap:5px}
+}
+@media(max-width:375px){
+ .options{padding:10px}.switch{padding:9px}.switch b{font-size:.78rem}
+ .switch i{width:23px;height:15px}.switch i:before{width:9px;height:9px}
+ .switch[aria-pressed=true] i:before{left:11px}.staylist .stay small{font-size:.66rem}
+ .route>span{font-size:.7rem}.route b{gap:4px}
+}
+@media(max-width:347px){
+ .switch i{display:none}.options h2{font-size:.94rem}.options .plain{font-size:.7rem}
+ .route>span{font-size:.66rem}.route b{font-size:.78rem}
+ .staylist .stay small{font-size:.61rem}.cap{font-size:.77rem}
+}

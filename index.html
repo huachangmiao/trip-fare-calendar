@@ -6,11 +6,11 @@
 <meta name="robots" content="noindex,nofollow,noarchive">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#f4f7fd">
-<title>春节旅行日历 · 清迈、普吉岛、新加坡</title>
+<title>春节旅行日历 · 普吉汇合 · 清迈、普吉岛、新加坡</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232753d7'/%3E%3Cpath d='M6 15 26 6 18 26 14 18Z' fill='white'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="responsive.css">
-<script src="fliggy.js" defer></script><script src="model.js" defer></script><script src="app.js" defer></script><script src="planner.js" defer></script>
+<link rel="stylesheet" href="style.css?v=270201b">
+<link rel="stylesheet" href="responsive.css?v=270201b">
+<script src="fliggy.js?v=270201b" defer></script><script src="model.js?v=270201b" defer></script><script src="app.js?v=270201b" defer></script><script src="planner.js?v=270201b" defer></script>
 </head>
 <body>
 <header><div class="wrap topbar">
@@ -21,14 +21,14 @@
 <div class="hero">
 <div><h1>清迈<span>·</span>普吉岛<span>·</span>新加坡</h1>
 <div class="subtitle"><span><i data-ico="pin"></i>北京往返</span><span><i data-ico="people"></i>2 大 1 小</span><span id="spanDates"></span></div></div>
-<img alt="" src="skyline.svg"></div>
+<img alt="" src="skyline.svg?v=270201b"></div>
 <div class="layout">
 <section class="card arrange">
-<div class="head"><h2>调整出发日期</h2><button class="plain" id="reset"><i data-ico="undo"></i>恢复原计划</button></div>
-<p class="small hint"><i data-ico="move"></i>左右拖动或点选日期，机酒合计随之更新。遇到冲突会自动调整相邻航段。</p>
+<div class="head"><h2>调整出发日期</h2><button class="plain" id="reset"><i data-ico="undo"></i>恢复原定行程</button></div>
+<p class="small hint"><i data-ico="move"></i>左右拖动或点选日期。两班飞普吉的日期同步变化，方便当天汇合。</p>
 <div class="colnames"><span>航段及乘客</span><b>提前一天</b><b>原定日期</b><b>推后一天</b></div>
 <div id="timeline"></div>
-<div id="rules"><i data-ico="check"></i><span>清迈汇合至少 1 晚 · 普吉至少 3 晚 · 新加坡至少 2 晚</span></div>
+<div id="rules"><i data-ico="check"></i><span id="meet">普吉同日汇合 · 到达时间均为当地时间</span></div>
 </section>
 <aside class="card summary">
 <div class="cap"><span>机票 + 住宿</span><span id="duration"></span></div>
@@ -40,6 +40,8 @@
 </aside>
 </div>
 <section id="presets" aria-label="行程预设"></section>
+<section class="card options"><div class="head"><h2>不改日期，还能省多少</h2><button class="plain" id="comfort">恢复舒适安排</button></div>
+<p class="small" id="optNote"></p><div id="switches"></div></section>
 <section class="card details" id="details">
 <div class="head"><h2>各平台报价</h2><div class="tabs"><button id="showAir">机票</button><button id="showRooms">酒店</button></div></div>
 <div class="modes"><span>合计采用</span><div class="selectbox"><select id="mode" aria-label="合计采用的报价"><option value="ctrip">携程机票 + Trip.com 酒店</option><option value="trip">全部用 Trip.com</option><option value="best">逐项选择最低完整报价</option></select><i data-ico="down"></i></div>
