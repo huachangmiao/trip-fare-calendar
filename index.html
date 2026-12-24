@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f4f7fd">
+<title>春节旅行日历 · 清迈、普吉岛、新加坡</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232753d7'/%3E%3Cpath d='M6 15 26 6 18 26 14 18Z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="responsive.css">
+<script src="fliggy.js" defer></script><script src="model.js" defer></script><script src="app.js" defer></script><script src="planner.js" defer></script>
+</head>
+<body>
+<header><div class="wrap topbar">
+<div class="logo"><i data-ico="plane"></i>春节旅行日历<span>2027</span></div>
+<div class="tools"><button class="plain" id="help" aria-label="查价说明"><i data-ico="info"></i>查价说明</button><button id="share" title="复制当前行程及日期链接" class="soft"><i data-ico="copy"></i>复制行程</button></div>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<div><h1>清迈<span>·</span>普吉岛<span>·</span>新加坡</h1>
+<div class="subtitle"><span><i data-ico="pin"></i>北京往返</span><span><i data-ico="people"></i>2 大 1 小</span><span id="spanDates"></span></div></div>
+<img alt="" src="skyline.svg"></div>
+<div class="layout">
+<section class="card arrange">
+<div class="head"><h2>调整出发日期</h2><button class="plain" id="reset"><i data-ico="undo"></i>恢复原计划</button></div>
+<p class="small hint"><i data-ico="move"></i>左右拖动或点选日期，机酒合计随之更新。遇到冲突会自动调整相邻航段。</p>
+<div class="colnames"><span>航段及乘客</span><b>提前一天</b><b>原定日期</b><b>推后一天</b></div>
+<div id="timeline"></div>
+<div id="rules"><i data-ico="check"></i><span>清迈汇合至少 1 晚 · 普吉至少 3 晚 · 新加坡至少 2 晚</span></div>
+</section>
+<aside class="card summary">
+<div class="cap"><span>机票 + 住宿</span><span id="duration"></span></div>
+<div class="big" id="total" aria-live="polite"></div>
+<div id="savings"></div>
+<div class="subtotal"><div><span><i data-ico="plane"></i>机票 · 含托运</span><strong id="air"></strong></div><div><span><i data-ico="bed"></i>住宿 · 含税费</span><strong id="hotel"></strong></div></div>
+<div class="staylist"><div class="head"><h3>住宿安排</h3><button class="linklike" id="toRooms">查看酒店</button></div><div id="stays"></div></div>
+<div id="recommend"></div>
+</aside>
+</div>
+<section id="presets" aria-label="行程预设"></section>
+<section class="card details" id="details">
+<div class="head"><h2>各平台报价</h2><div class="tabs"><button id="showAir">机票</button><button id="showRooms">酒店</button></div></div>
+<div class="modes"><span>合计采用</span><div class="selectbox"><select id="mode" aria-label="合计采用的报价"><option value="ctrip">携程机票 + Trip.com 酒店</option><option value="trip">全部用 Trip.com</option><option value="best">逐项选择最低完整报价</option></select><i data-ico="down"></i></div>
+<button id="enter" class="soft"><i data-ico="edit"></i>补录实价</button></div>
+<p id="compareNote" class="small"></p><div id="quotes"></div>
+<div id="notes"></div>
+</section>
+<section class="card plan"><div class="head"><h2>每天怎么玩</h2><button class="plain" id="expandPlan" aria-expanded="false" aria-controls="dayplan">展开日程<i data-ico="down"></i></button></div><div id="dayplan" hidden></div></section>
+<footer>2026 年 12 月 24 日查价 · 人民币 · 航班均显示当地时间 · 价格和库存以预订页为准</footer>
+</main>
+<dialog id="modal"><form method="dialog"><div class="head"><h2 id="modalTitle"></h2><button aria-label="关闭" class="plain close" value="close"><i data-ico="close"></i></button></div></form><div id="modalBody"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>
